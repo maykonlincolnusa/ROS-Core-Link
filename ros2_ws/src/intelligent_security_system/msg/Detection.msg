@@ -1,0 +1,12 @@
+std_msgs/Header header
+string detection_id
+string label
+float32 confidence
+float32 motion_score
+int32 bbox_x
+int32 bbox_y
+int32 bbox_width
+int32 bbox_height
+bool is_motion
+string source
+string image_uri

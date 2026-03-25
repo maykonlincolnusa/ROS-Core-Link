@@ -1,0 +1,54 @@
+camera_node:
+  ros__parameters:
+    camera_index: 0
+    video_source: ""
+    fps: 5.0
+    frame_width: 640
+    frame_height: 480
+    use_mock_stream: true
+    display_window: false
+    debug_mode: false
+
+vision_node:
+  ros__parameters:
+    motion_threshold: 210
+    min_area: 1500
+    confidence_floor: 0.35
+    display_window: false
+    debug_mode: false
+    history: 200
+    dilation_iterations: 2
+
+processing_node:
+  ros__parameters:
+    aggregation_window_sec: 2.0
+    publish_period_sec: 2.0
+    min_confidence: 0.35
+    min_motion_score: 0.05
+    noise_bbox_area_min: 1200
+    max_detections_in_window: 100
+    suspicious_threshold: 0.55
+    emit_normal_events: true
+    debug_mode: false
+
+decision_node:
+  ros__parameters:
+    suspicious_threshold: 0.6
+    use_ml_model: true
+    debug_mode: false
+
+control_node:
+  ros__parameters:
+    service_wait_sec: 2.0
+    debug_mode: false
+
+cloud_node:
+  ros__parameters:
+    aws_region: "us-east-1"
+    s3_bucket: "intelligent-security-events"
+    kinesis_stream: "security-events-stream"
+    mock_mode: true
+    local_spool_dir: "cloud_spool"
+    store_only_suspicious_images: true
+    service_wait_sec: 2.0
+    debug_mode: false

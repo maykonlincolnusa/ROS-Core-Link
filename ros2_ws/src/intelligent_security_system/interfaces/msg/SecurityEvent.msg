@@ -1,0 +1,10 @@
+std_msgs/Header header
+string event_id
+uint32 detection_count
+float32 average_confidence
+float32 average_motion
+float32 threat_score
+bool suspicious
+string severity
+string summary
+string serialized_context

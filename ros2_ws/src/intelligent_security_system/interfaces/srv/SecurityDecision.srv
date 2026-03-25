@@ -1,0 +1,14 @@
+string event_id
+uint32 detection_count
+float32 average_confidence
+float32 average_motion
+float32 threat_score
+bool provisional_suspicious
+string severity
+string summary
+string serialized_context
+---
+bool suspicious
+float32 final_score
+string severity
+string rationale
